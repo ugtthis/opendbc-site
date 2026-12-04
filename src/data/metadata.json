@@ -21345,14 +21345,15 @@
     ]
   },
   {
-    "name": "Lexus IS 2022-24",
+    "name": "Lexus IS 2022-25",
     "make": "Lexus",
     "model": "IS",
-    "years": "2022-24",
+    "years": "2022-25",
     "year_list": [
       "2022",
       "2023",
-      "2024"
+      "2024",
+      "2025"
     ],
     "package": "All",
     "video": null,
@@ -21368,7 +21369,7 @@
     "detail_sentence": "openpilot upgrades your <strong>Lexus IS</strong> with automated lane centering <strong>at all speeds</strong>, and adaptive cruise control <strong>that automatically resumes from a stop</strong>. Traffic light and stop sign handling is also available in <a href='https://blog.comma.ai/090release/#experimental-mode' target='_blank' class='highlight'>Experimental mode</a>.",
     "car_fingerprint": "LEXUS_IS_TSS2",
     "brand": "toyota",
-    "buy_link": "https://comma.ai/shop/comma-four?harness=Lexus%20IS%202022-24",
+    "buy_link": "https://comma.ai/shop/comma-four?harness=Lexus%20IS%202022-25",
     "longitudinal": "openpilot",
     "fsr_longitudinal": "0 mph",
     "fsr_steering": "0 mph",
@@ -30073,6 +30074,100 @@
     "car_fingerprint": "TOYOTA_COROLLA_TSS2",
     "brand": "toyota",
     "buy_link": "https://comma.ai/shop/comma-four?harness=Toyota%20Corolla%20Cross%20Hybrid%20(Non-US%20only)%202020-22",
+    "longitudinal": "openpilot",
+    "fsr_longitudinal": "17 mph",
+    "fsr_steering": "0 mph",
+    "steering_torque": "full",
+    "auto_resume_star": "empty",
+    "wheelbase": 2.6700000762939453,
+    "steer_ratio": 13.899999618530273,
+    "radar_delay": 0.0,
+    "wheel_speed_factor": 1.0,
+    "steer_actuator_delay": 0.11999999731779099,
+    "steer_limit_timer": 0.4000000059604645,
+    "tire_stiffness_factor": 0.4440000057220459,
+    "tire_stiffness_front_per_mass": 54.46440505981445,
+    "tire_stiffness_rear_per_mass": 67.64774322509766,
+    "experimental_longitudinal_available": false,
+    "openpilot_longitudinal_control": true,
+    "dashcam_only": false,
+    "pcm_cruise": true,
+    "flags": 1048,
+    "auto_resume_sng": true,
+    "radarUnavailable": false,
+    "passive": false,
+    "stop_accel": -2.0,
+    "longitudinal_actuator_delay": 0.15000000596046448,
+    "max_lateral_accel": 1.868866205215454,
+    "network_location": "fwdCamera",
+    "steer_control_type": "torque",
+    "center_to_front_ratio_base": 0.5,
+    "bus_lookup": {
+      "pt": "toyota_nodsu_pt_generated",
+      "radar": "toyota_tss2_adas"
+    },
+    "min_steer_speed_base": 0.0,
+    "min_enable_speed_base": -1.0,
+    "tire_stiffness_factor_base": 0.444,
+    "center_to_front_ratio": 0.5,
+    "harness": "toyota_a",
+    "tools_required": [],
+    "parts": [
+      {
+        "name": "Toyota A connector",
+        "type": "connector",
+        "count": 1
+      },
+      {
+        "name": "comma four",
+        "type": "device",
+        "count": 1
+      },
+      {
+        "name": "harness box",
+        "type": "accessory",
+        "count": 1
+      },
+      {
+        "name": "comma power v3",
+        "type": "accessory",
+        "count": 1
+      },
+      {
+        "name": "mount",
+        "type": "mount",
+        "count": 1
+      },
+      {
+        "name": "OBD-C cable (2 ft)",
+        "type": "cable",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Toyota Corolla Cross Hybrid (Taiwan only) 2026",
+    "make": "Toyota",
+    "model": "Corolla Cross Hybrid (Taiwan only)",
+    "years": "2026",
+    "year_list": [
+      "2026"
+    ],
+    "package": "All",
+    "video": null,
+    "setup_video": null,
+    "footnotes": [],
+    "setup_notes": [],
+    "min_steer_speed": 0.0,
+    "min_enable_speed": 7.5,
+    "auto_resume": false,
+    "merged": true,
+    "support_type": "Upstream",
+    "support_link": "#upstream",
+    "detail_sentence": "openpilot upgrades your <strong>Toyota Corolla Cross Hybrid (Taiwan only)</strong> with automated lane centering and adaptive cruise control <strong>while driving above 17 mph</strong>. Traffic light and stop sign handling is also available in <a href='https://blog.comma.ai/090release/#experimental-mode' target='_blank' class='highlight'>Experimental mode</a>.",
+    "car_fingerprint": "TOYOTA_COROLLA_TSS2",
+    "brand": "toyota",
+    "buy_link": "https://comma.ai/shop/comma-four?harness=Toyota%20Corolla%20Cross%20Hybrid%20(Taiwan%20only)%202026",
     "longitudinal": "openpilot",
     "fsr_longitudinal": "17 mph",
     "fsr_steering": "0 mph",
