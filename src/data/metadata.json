@@ -24529,6 +24529,101 @@
     ]
   },
   {
+    "name": "Peugeot 508 2018-20",
+    "make": "Peugeot",
+    "model": "508",
+    "years": "2018-20",
+    "year_list": [
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "package": "Adaptive Cruise Control (ACC) & Lane Assist",
+    "video": null,
+    "setup_video": null,
+    "footnotes": [],
+    "setup_notes": [],
+    "min_steer_speed": 0.0,
+    "min_enable_speed": -1.0,
+    "auto_resume": true,
+    "merged": true,
+    "support_type": "Dashcam mode",
+    "support_link": "#dashcam",
+    "detail_sentence": "openpilot upgrades your <strong>Peugeot 508</strong> with automated lane centering <strong>at all speeds</strong>, and adaptive cruise control <strong>that automatically resumes from a stop</strong>.",
+    "car_fingerprint": "PSA_PEUGEOT_508",
+    "brand": "psa",
+    "buy_link": "https://comma.ai/shop/comma-four?harness=Peugeot%20508%202018-20",
+    "longitudinal": "Stock",
+    "fsr_longitudinal": "0 mph",
+    "fsr_steering": "0 mph",
+    "steering_torque": "full",
+    "auto_resume_star": "full",
+    "wheelbase": 2.7899999618530273,
+    "steer_ratio": 17.600000381469727,
+    "radar_delay": 0.0,
+    "wheel_speed_factor": 1.0,
+    "steer_actuator_delay": 0.30000001192092896,
+    "steer_limit_timer": 0.10000000149011612,
+    "tire_stiffness_factor": 1.0,
+    "tire_stiffness_front_per_mass": 109.52462005615234,
+    "tire_stiffness_rear_per_mass": 173.1361083984375,
+    "experimental_longitudinal_available": false,
+    "openpilot_longitudinal_control": false,
+    "dashcam_only": true,
+    "pcm_cruise": true,
+    "flags": 0,
+    "auto_resume_sng": true,
+    "radarUnavailable": true,
+    "passive": false,
+    "stop_accel": -2.0,
+    "longitudinal_actuator_delay": 0.15000000596046448,
+    "max_lateral_accel": 2.0,
+    "network_location": "fwdCamera",
+    "steer_control_type": "angle",
+    "center_to_front_ratio_base": 0.5,
+    "bus_lookup": {
+      "pt": "psa_aee2010_r3"
+    },
+    "min_steer_speed_base": 0.0,
+    "min_enable_speed_base": -1.0,
+    "tire_stiffness_factor_base": 1.0,
+    "center_to_front_ratio": 0.5,
+    "harness": "psa_a",
+    "tools_required": [],
+    "parts": [
+      {
+        "name": "PSA A connector",
+        "type": "connector",
+        "count": 1
+      },
+      {
+        "name": "comma four",
+        "type": "device",
+        "count": 1
+      },
+      {
+        "name": "harness box",
+        "type": "accessory",
+        "count": 1
+      },
+      {
+        "name": "long OBD-C cable (9.5 ft)",
+        "type": "cable",
+        "count": 1
+      },
+      {
+        "name": "mount",
+        "type": "mount",
+        "count": 1
+      },
+      {
+        "name": "OBD-C cable (2 ft)",
+        "type": "cable",
+        "count": 1
+      }
+    ]
+  },
+  {
     "name": "Porsche Macan 2017-24",
     "make": "Porsche",
     "model": "Macan",
